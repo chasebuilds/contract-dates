@@ -1,0 +1,169 @@
+{
+  "kind": "vendor",
+  "seed": 68,
+  "date_order": "US",
+  "title": "SERVICES AGREEMENT",
+  "gold": [
+    {
+      "phrase": "April 17, 2027",
+      "sentence": "Vendor shall finish all milestones in the Statement of Work by April 17, 2027.",
+      "kind": "absolute",
+      "status": "resolved",
+      "dates": [
+        "2027-04-17"
+      ],
+      "type": "delivery",
+      "party": "Vendor",
+      "trap": null
+    },
+    {
+      "phrase": "on the last business day of each month",
+      "sentence": "Vendor shall deliver a written status report to Client on the last business day of each month.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2027-01-29",
+        "2027-02-26",
+        "2027-03-31",
+        "2027-04-30",
+        "2027-05-28",
+        "2027-06-30",
+        "2027-07-30",
+        "2027-08-31",
+        "2027-09-30",
+        "2027-10-29",
+        "2027-11-30",
+        "2027-12-30",
+        "2028-01-31",
+        "2028-02-29",
+        "2028-03-31",
+        "2028-04-28",
+        "2028-05-31",
+        "2028-06-30",
+        "2028-07-31",
+        "2028-08-31",
+        "2028-09-29",
+        "2028-10-31",
+        "2028-11-30",
+        "2028-12-29",
+        "2029-01-31",
+        "2029-02-28",
+        "2029-03-30",
+        "2029-04-30",
+        "2029-05-31",
+        "2029-06-29",
+        "2029-07-31",
+        "2029-08-31",
+        "2029-09-28",
+        "2029-10-31",
+        "2029-11-30",
+        "2029-12-31"
+      ],
+      "type": "reporting",
+      "party": "Vendor",
+      "trap": null
+    },
+    {
+      "phrase": "within forty-five (90) days after receipt of a proper invoice",
+      "sentence": "Undisputed amounts are payable by Client within forty-five (90) days after receipt of a proper invoice.",
+      "kind": "event",
+      "status": "conflict",
+      "dates": [],
+      "type": "payment",
+      "party": "Client",
+      "trap": "number-conflict"
+    },
+    {
+      "phrase": "within five (5) Business Days after the Services Start Date",
+      "sentence": "Vendor must name Client as an additional insured and provide the endorsement within five (5) Business Days after the Services Start Date.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2027-01-25"
+      ],
+      "type": "insurance",
+      "party": "Vendor",
+      "trap": null
+    },
+    {
+      "phrase": "no later than three (3) months after the Services Start Date",
+      "sentence": "Vendor shall prepare a written assessment of service levels no later than three (3) months after the Services Start Date.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2027-04-19"
+      ],
+      "type": "reporting",
+      "party": "Vendor",
+      "trap": null
+    },
+    {
+      "phrase": "upon fifteen (15) days' prior written notice",
+      "sentence": "Client may terminate this Agreement for convenience upon fifteen (15) days' prior written notice to Vendor.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "termination",
+      "party": "Client",
+      "trap": null
+    },
+    {
+      "phrase": "no later than sixty days after the expiration of this Agreement",
+      "sentence": "Vendor must send its last bill for the Services no later than sixty days after the expiration of this Agreement.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2029-03-01"
+      ],
+      "type": "payment",
+      "party": "Vendor",
+      "trap": null
+    },
+    {
+      "phrase": "within five (5) days after the Effective Date",
+      "sentence": "Vendor shall complete background checks for all assigned personnel within five (5) days after the Effective Date.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2027-01-15"
+      ],
+      "type": "other",
+      "party": "Vendor",
+      "trap": null
+    },
+    {
+      "phrase": "within fifteen (15) days after the Acceptance Date",
+      "sentence": "Vendor shall complete the installation walkthrough within fifteen (15) days after the Acceptance Date.",
+      "kind": "relative",
+      "status": "unresolved",
+      "dates": [],
+      "type": "delivery",
+      "party": "Vendor",
+      "trap": "undefined-anchor"
+    },
+    {
+      "phrase": "no later than fifteen (15) days after the Possession Date",
+      "sentence": "Client will settle the setup charge no later than fifteen (15) days after the Possession Date.",
+      "kind": "relative",
+      "status": "unresolved",
+      "dates": [],
+      "type": "payment",
+      "party": "Client",
+      "trap": "cycle"
+    }
+  ],
+  "anchors": {
+    "effective date": "2027-01-10",
+    "services start date": "2027-01-17",
+    "expiration date": "2028-12-31",
+    "possession date": null,
+    "access date": null
+  },
+  "traps": [
+    "cycle",
+    "holiday-window",
+    "number-conflict",
+    "undefined-anchor"
+  ],
+  "split": "all"
+}

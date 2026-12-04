@@ -1,0 +1,15 @@
+MUTUAL NONDISCLOSURE AGREEMENT
+
+This Mutual Nondisclosure Agreement (this "Agreement") is entered into as of February 29, 2028 (the "Effective Date") by and between Demo Freight Co., a corporation ("Company"), and Demo Logistics LLC, a limited liability company ("Recipient").
+
+1. Term. This Agreement shall expire on February 27, 2029.
+
+2. Return of Materials. Recipient shall deliver all copies of Confidential Information to Company within ten (10) days after Company's written request.
+
+3. Survival. Recipient's duty to protect Confidential Information shall survive for 3 years after the expiration of this Agreement.
+
+4. Compelled Disclosure. Recipient shall alert Company to any government request for Confidential Information within two (2) Business Days after receipt of a subpoena.
+
+5. Certification. Recipient shall attest to its handling of Confidential Information on each anniversary of the Effective Date.
+
+6. Notices. Notices to Company shall be sent to privacy@example.com.

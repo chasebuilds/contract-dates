@@ -1,0 +1,62 @@
+{
+  "kind": "nda",
+  "seed": 3,
+  "date_order": "US",
+  "title": "MUTUAL NONDISCLOSURE AGREEMENT",
+  "gold": [
+    {
+      "phrase": "within ten (10) days after Company's written request",
+      "sentence": "Recipient shall deliver all copies of Confidential Information to Company within ten (10) days after Company's written request.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "delivery",
+      "party": "Recipient",
+      "trap": null
+    },
+    {
+      "phrase": "for 3 years after the expiration of this Agreement",
+      "sentence": "Recipient's duty to protect Confidential Information shall survive for 3 years after the expiration of this Agreement.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2032-02-27"
+      ],
+      "type": "confidentiality_survival",
+      "party": "Recipient",
+      "trap": null
+    },
+    {
+      "phrase": "within two (2) Business Days after receipt of a subpoena",
+      "sentence": "Recipient shall alert Company to any government request for Confidential Information within two (2) Business Days after receipt of a subpoena.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "notice",
+      "party": "Recipient",
+      "trap": null
+    },
+    {
+      "phrase": "on each anniversary of the Effective Date",
+      "sentence": "Recipient shall attest to its handling of Confidential Information on each anniversary of the Effective Date.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2029-02-28",
+        "2030-02-28",
+        "2031-02-28"
+      ],
+      "type": "reporting",
+      "party": "Recipient",
+      "trap": null
+    }
+  ],
+  "anchors": {
+    "effective date": "2028-02-29",
+    "expiration date": "2029-02-27"
+  },
+  "traps": [
+    "feb29"
+  ],
+  "split": "all"
+}

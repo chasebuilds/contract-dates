@@ -1,0 +1,118 @@
+{
+  "kind": "saas",
+  "seed": 26,
+  "date_order": "US",
+  "title": "SUBSCRIPTION AGREEMENT",
+  "gold": [
+    {
+      "phrase": "at least sixty (120) days prior to the end of the then-current term",
+      "sentence": "This Agreement shall automatically renew for successive 1 year renewal terms unless either party gives written notice of non-renewal at least sixty (120) days prior to the end of the then-current term.",
+      "kind": "renewal",
+      "status": "conflict",
+      "dates": [
+        "2032-06-08"
+      ],
+      "type": "renewal",
+      "party": "Either party",
+      "trap": "number-conflict"
+    },
+    {
+      "phrase": "net 30",
+      "sentence": "Customer will settle each invoice on terms of net 30.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "payment",
+      "party": "Customer",
+      "trap": null
+    },
+    {
+      "phrase": "at least 60 days prior to the end of the then-current term",
+      "sentence": "Provider will inform Customer in writing of any fee adjustment at least 60 days prior to the end of the then-current term.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2032-06-08"
+      ],
+      "type": "notice",
+      "party": "Provider",
+      "trap": null
+    },
+    {
+      "phrase": "annually on June 30",
+      "sentence": "Provider shall deliver to Customer a copy of its most recent SOC 2 Type II report annually on June 30.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2030-07-01",
+        "2031-06-30",
+        "2032-06-30"
+      ],
+      "type": "reporting",
+      "party": "Provider",
+      "trap": null
+    },
+    {
+      "phrase": "within 30 days after termination of this Agreement",
+      "sentence": "Provider shall return all Customer Data in a standard export format within 30 days after termination of this Agreement.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "delivery",
+      "party": "Provider",
+      "trap": null
+    },
+    {
+      "phrase": "for 3 years after termination of this Agreement",
+      "sentence": "The restrictions in this Section continue for 3 years after termination of this Agreement.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "confidentiality_survival",
+      "party": null,
+      "trap": null
+    },
+    {
+      "phrase": "upon 30 days' prior written notice",
+      "sentence": "Either party may terminate this Agreement for convenience upon 30 days' prior written notice.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "termination",
+      "party": "Either party",
+      "trap": null
+    },
+    {
+      "phrase": "within fifteen days after the Acceptance Date",
+      "sentence": "Provider shall deliver the configured system within fifteen days after the Acceptance Date.",
+      "kind": "relative",
+      "status": "unresolved",
+      "dates": [],
+      "type": "delivery",
+      "party": "Provider",
+      "trap": "undefined-anchor"
+    },
+    {
+      "phrase": "no later than 15 days after the Possession Date",
+      "sentence": "Customer shall remit the setup fee no later than 15 days after the Possession Date.",
+      "kind": "relative",
+      "status": "unresolved",
+      "dates": [],
+      "type": "payment",
+      "party": "Customer",
+      "trap": "cycle"
+    }
+  ],
+  "anchors": {
+    "effective date": "2029-08-08",
+    "expiration date": "2032-08-07",
+    "possession date": null,
+    "access date": null
+  },
+  "traps": [
+    "cycle",
+    "number-conflict",
+    "undefined-anchor"
+  ],
+  "split": "all"
+}

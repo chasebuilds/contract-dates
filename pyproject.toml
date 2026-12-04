@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-dates"
+version = "0.1.0"
+description = "Extract renewal and notice deadlines, payment schedules and other key dates from contracts and leases into a table, an ICS calendar and an HTML report."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "chasebuilds" }]
+dependencies = []
+keywords = ["contracts", "leases", "deadlines", "calendar", "ics", "renewal", "docx"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business",
+    "Topic :: Text Processing",
+]
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4.0"]
+dev = ["pytest>=7", "ruff>=0.5", "pypdf>=4.0"]
+
+[project.scripts]
+contract-dates = "contract_dates.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q -p no:cacheprovider"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# inline CSS, HTML and SVG templates read better unwrapped
+"src/contract_dates/report.py" = ["E501"]
+# contract wording templates
+"src/contract_dates/synth.py" = ["E501"]
+# contract text fixtures
+"tests/*" = ["E501"]

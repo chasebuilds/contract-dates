@@ -1,0 +1,160 @@
+{
+  "kind": "lease",
+  "seed": 11,
+  "date_order": "US",
+  "title": "COMMERCIAL LEASE",
+  "gold": [
+    {
+      "phrase": "on the fifth day of each calendar month",
+      "sentence": "Base Rent for the Premises shall be paid by Tenant on the fifth day of each calendar month at the address Landlord designates.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2028-04-05",
+        "2028-05-05",
+        "2028-06-05",
+        "2028-07-05",
+        "2028-08-05",
+        "2028-09-05",
+        "2028-10-05",
+        "2028-11-05",
+        "2028-12-05",
+        "2029-01-05",
+        "2029-02-05",
+        "2029-03-05",
+        "2029-04-05",
+        "2029-05-05",
+        "2029-06-05",
+        "2029-07-05",
+        "2029-08-05",
+        "2029-09-05",
+        "2029-10-05",
+        "2029-11-05",
+        "2029-12-05",
+        "2030-01-05",
+        "2030-02-05",
+        "2030-03-05",
+        "2030-04-05",
+        "2030-05-05",
+        "2030-06-05",
+        "2030-07-05",
+        "2030-08-05",
+        "2030-09-05",
+        "2030-10-05",
+        "2030-11-05",
+        "2030-12-05",
+        "2031-01-05",
+        "2031-02-05"
+      ],
+      "type": "payment",
+      "party": "Tenant",
+      "trap": null
+    },
+    {
+      "phrase": "within ten days after the date due",
+      "sentence": "If any installment of Rent is not received within ten days after the date due, Tenant shall pay Landlord a late charge equal to five percent of the overdue amount.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "payment",
+      "party": "Tenant",
+      "trap": null
+    },
+    {
+      "phrase": "no later than thirty days prior to the Commencement Date",
+      "sentence": "Tenant must provide certificates of insurance naming Landlord as additional insured no later than thirty days prior to the Commencement Date.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2028-02-20"
+      ],
+      "type": "insurance",
+      "party": "Tenant",
+      "trap": null
+    },
+    {
+      "phrase": "no later than one hundred twenty days prior to the expiration of the Initial Term",
+      "sentence": "Tenant shall have the option to renew this Lease for one further term of five years, exercisable by written notice delivered no later than one hundred twenty days prior to the expiration of the Initial Term.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2032-11-20"
+      ],
+      "type": "renewal",
+      "party": "Tenant",
+      "trap": null
+    },
+    {
+      "phrase": "not less than one hundred eighty days prior to the Early Termination Date",
+      "sentence": "Tenant may end this Lease as of the Early Termination Date provided Tenant notifies Landlord in writing not less than one hundred eighty days prior to the Early Termination Date.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2030-09-22"
+      ],
+      "type": "termination",
+      "party": "Tenant",
+      "trap": null
+    },
+    {
+      "phrase": "within one hundred twenty (120) days after the end of each calendar year",
+      "sentence": "Tenant shall deliver to Landlord annual financial statements certified by an officer of Tenant within one hundred twenty (120) days after the end of each calendar year.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2029-04-30",
+        "2030-04-30"
+      ],
+      "type": "reporting",
+      "party": "Tenant",
+      "trap": null
+    },
+    {
+      "phrase": "no later than fifteen Business Days after the Effective Date",
+      "sentence": "Landlord shall finish the improvements described in Exhibit B no later than fifteen Business Days after the Effective Date.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2028-03-21"
+      ],
+      "type": "delivery",
+      "party": "Landlord",
+      "trap": null
+    },
+    {
+      "phrase": "on each anniversary of the Commencement Date",
+      "sentence": "Tenant shall furnish updated evidence of its liability coverage on each anniversary of the Commencement Date.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2029-03-21",
+        "2030-03-21"
+      ],
+      "type": "insurance",
+      "party": "Tenant",
+      "trap": null
+    },
+    {
+      "phrase": "within 10 days after the expiration of the Initial Term",
+      "sentence": "Tenant shall restore the storefront to its original condition within 10 days after the expiration of the Initial Term.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2033-03-30"
+      ],
+      "type": "other",
+      "party": "Tenant",
+      "trap": null
+    }
+  ],
+  "anchors": {
+    "effective date": "2028-02-29",
+    "commencement date": "2028-03-21",
+    "expiration date": "2033-03-20",
+    "early termination date": "2031-03-21"
+  },
+  "traps": [
+    "feb29"
+  ],
+  "split": "all"
+}

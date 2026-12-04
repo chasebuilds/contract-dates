@@ -1,0 +1,26 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+# build
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+# outputs
+out/
+output/
+*.ics
+*.report.html
+# notes
+notes/
+HANDOFF.md
+task_plan.md
+findings.md
+progress.md
+.claude/

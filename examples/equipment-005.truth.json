@@ -1,0 +1,146 @@
+{
+  "kind": "equipment",
+  "seed": 5,
+  "date_order": "US",
+  "title": "EQUIPMENT RENTAL AGREEMENT",
+  "gold": [
+    {
+      "phrase": "on the first (1st) day of each month",
+      "sentence": "Rental charges are payable by Lessee on the first (1st) day of each month.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2028-03-01",
+        "2028-04-03",
+        "2028-05-01",
+        "2028-06-01",
+        "2028-07-03",
+        "2028-08-01",
+        "2028-09-01",
+        "2028-10-02",
+        "2028-11-01",
+        "2028-12-01",
+        "2029-01-02",
+        "2029-02-01",
+        "2029-03-01",
+        "2029-04-02",
+        "2029-05-01",
+        "2029-06-01",
+        "2029-07-02",
+        "2029-08-01",
+        "2029-09-04",
+        "2029-10-01",
+        "2029-11-01",
+        "2029-12-03",
+        "2030-01-02",
+        "2030-02-01",
+        "2030-03-01",
+        "2030-04-01",
+        "2030-05-01",
+        "2030-06-03",
+        "2030-07-01",
+        "2030-08-01",
+        "2030-09-03",
+        "2030-10-01",
+        "2030-11-01",
+        "2030-12-02",
+        "2031-01-02",
+        "2031-02-03"
+      ],
+      "type": "payment",
+      "party": "Lessee",
+      "trap": null
+    },
+    {
+      "phrase": "not later than two (4) Business Days prior to the Delivery Date",
+      "sentence": "Lessee must name Lessor as loss payee and deliver the endorsement not later than two (4) Business Days prior to the Delivery Date.",
+      "kind": "relative",
+      "status": "conflict",
+      "dates": [
+        "2028-03-10"
+      ],
+      "type": "insurance",
+      "party": "Lessee",
+      "trap": "number-conflict"
+    },
+    {
+      "phrase": "within fifteen (15) days after the expiration of the Rental Period",
+      "sentence": "Lessee shall surrender the Equipment at the original delivery site within fifteen (15) days after the expiration of the Rental Period.",
+      "kind": "relative",
+      "status": "resolved",
+      "dates": [
+        "2029-09-28"
+      ],
+      "type": "delivery",
+      "party": "Lessee",
+      "trap": null
+    },
+    {
+      "phrase": "within fifteen (15) days after the end of each calendar quarter",
+      "sentence": "Lessee shall deliver a maintenance report for the Equipment within fifteen (15) days after the end of each calendar quarter.",
+      "kind": "recurring",
+      "status": "resolved",
+      "dates": [
+        "2028-04-17",
+        "2028-07-17",
+        "2028-10-16",
+        "2029-01-16",
+        "2029-04-16",
+        "2029-07-16",
+        "2029-10-15",
+        "2030-01-15",
+        "2030-04-15",
+        "2030-07-15",
+        "2030-10-15",
+        "2031-01-15"
+      ],
+      "type": "reporting",
+      "party": "Lessee",
+      "trap": null
+    },
+    {
+      "phrase": "upon thirty (30) days' written notice",
+      "sentence": "Lessor may cancel this rental upon thirty (30) days' written notice if any payment is overdue.",
+      "kind": "event",
+      "status": "event",
+      "dates": [],
+      "type": "termination",
+      "party": "Lessor",
+      "trap": null
+    },
+    {
+      "phrase": "within fifteen (15) days after the Acceptance Date",
+      "sentence": "Lessor will finish the site setup within fifteen (15) days after the Acceptance Date.",
+      "kind": "relative",
+      "status": "unresolved",
+      "dates": [],
+      "type": "delivery",
+      "party": "Lessor",
+      "trap": "undefined-anchor"
+    },
+    {
+      "phrase": "no later than thirty (30) days after the Possession Date",
+      "sentence": "Lessee will settle the setup charge no later than thirty (30) days after the Possession Date.",
+      "kind": "relative",
+      "status": "unresolved",
+      "dates": [],
+      "type": "payment",
+      "party": "Lessee",
+      "trap": "cycle"
+    }
+  ],
+  "anchors": {
+    "effective date": "2028-02-29",
+    "delivery date": "2028-03-14",
+    "expiration date": "2029-09-13",
+    "possession date": null,
+    "access date": null
+  },
+  "traps": [
+    "cycle",
+    "feb29",
+    "number-conflict",
+    "undefined-anchor"
+  ],
+  "split": "all"
+}

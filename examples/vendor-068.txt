@@ -1,0 +1,31 @@
+SERVICES AGREEMENT
+
+This Services Agreement (this "Agreement") is dated as of January 10, 2027 (the "Effective Date") and is between Sample Bakery Inc., a corporation ("Client"), and Example Widgets Inc., a corporation ("Vendor").
+
+1. Start. "Services Start Date" means the date that is seven (7) days after the Effective Date.
+
+2. Term. This Agreement shall expire on December 31, 2028 unless terminated earlier.
+
+3. Deliverables. Vendor shall finish all milestones in the Statement of Work by April 17, 2027.
+
+4. Status Reports. Vendor shall deliver a written status report to Client on the last business day of each month.
+
+5. Payment. Undisputed amounts are payable by Client within forty-five (90) days after receipt of a proper invoice.
+
+6. Insurance. Vendor must name Client as an additional insured and provide the endorsement within five (5) Business Days after the Services Start Date.
+
+7. Performance Review. Vendor shall prepare a written assessment of service levels no later than three (3) months after the Services Start Date.
+
+8. Termination. Client may terminate this Agreement for convenience upon fifteen (15) days' prior written notice to Vendor.
+
+9. Final Invoice. Vendor must send its last bill for the Services no later than sixty days after the expiration of this Agreement.
+
+10. Personnel. Vendor shall complete background checks for all assigned personnel within five (5) days after the Effective Date.
+
+11. Implementation. Vendor shall complete the installation walkthrough within fifteen (15) days after the Acceptance Date.
+
+12. Possession. "Possession Date" means the date that is 10 days after the Access Date. "Access Date" means the Possession Date. Client will settle the setup charge no later than fifteen (15) days after the Possession Date.
+
+13. Business Days. If any date for performance under this Agreement falls on a day that is not a Business Day, such date shall be extended to the next succeeding Business Day.
+
+14. Notices. Notices to Vendor shall be sent to contracts@example.com.
